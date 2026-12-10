@@ -7,6 +7,7 @@
 ```text
 .
 ├── README.md           # 项目说明文档
+├── welcome.html        # 简单欢迎页面
 ├── index2.html         # 主页面（较完整的静态页面实现）
 ├── index2.css          # 主页面对应的样式表
 ├── web作业.html         # 早期草稿版页面（以设计稿切图拼接为主）
